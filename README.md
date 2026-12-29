@@ -58,6 +58,11 @@ o movimento. A parte que conversa nunca comanda um motor diretamente.
 
 ![Quatro cores do anel de luz](imagens/cores-da-luz.jpg)
 
+O Qinti tem um pé na Argentina e outro no Peru, e mostra isso sem dizer nada: o coração na
+tela da base e o anel de luz juntam as cores dos dois países.
+
+![Qinti com o coração e a luz nas cores da Argentina e do Peru](imagens/argentina-peru.jpg)
+
 As tampas das juntas misturam símbolos do Peru e da Argentina: um colibri no ombro, o sol
 de Cusco no cotovelo e o amanhecer nos Andes no punho.
 

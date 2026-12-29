@@ -58,6 +58,11 @@ movement. The part that talks never drives a motor directly.
 
 ![Four colours of the light ring](imagens/cores-da-luz.jpg)
 
+Qinti has one foot in Argentina and the other in Peru, and shows it without a word: the heart
+on the base screen and the light ring bring together the colours of both countries.
+
+![Qinti with the heart and light in the colours of Argentina and Peru](imagens/argentina-peru.jpg)
+
 The joint caps mix symbols from Peru and Argentina: a hummingbird on the shoulder, the sun of
 Cusco on the elbow and sunrise over the Andes on the wrist.
 
