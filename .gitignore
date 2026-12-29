@@ -1,0 +1,24 @@
+.DS_Store
+*.blend1
+*.log
+.env
+.env.*
+
+# nunca entram neste repositório público
+*.stl
+*.step
+*.stp
+*.3mf
+*.obj
+*.blend
+*.dxf
+*.gcode
+*.py
+*.ino
+*.c
+*.cpp
+*.h
+*.bin
+*.kicad_*
+*.part
+*.asm
