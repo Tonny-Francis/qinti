@@ -12,7 +12,6 @@
 - A conversa pede, e o controle do braço decide. Nenhum comando de voz passa por cima dos limites.
 - Parada de emergência física, além da parada por programa.
 - Sem sinal, com erro ou com motor quente, o braço para.
-- Uma pessoa com experiência em robótica deve revisar o projeto antes do uso diário.
 
 ## Queda de energia
 
@@ -35,7 +34,7 @@ a força do toque e achar os pontos cegos.
 | Risco | Situação |
 |---|---|
 | Quebra do redutor impresso | sem teste real |
-| Dedo preso nas juntas ou na garra | falta revisão |
+| Dedo preso nas juntas ou na garra | falta testar |
 | Aquecimento dos motores no plástico | falta medir |
 | Grampo soltar com a mesa em movimento | falta testar |
 | Pontos cegos dos sensores | falta mapear |
