@@ -21,10 +21,21 @@ ponta fica apagada.
 Motores, parafusos e encaixes ficam escondidos. Só os cabos aparecem, nas juntas. Isso
 complica a montagem, mas ele precisa parecer um objeto da casa, não uma máquina.
 
-## Olhar parado, corpo em movimento
+## Um eixo a mais
 
-O braço tem um eixo a mais do que precisaria. Com ele, o cotovelo pode sair do caminho
-enquanto o rosto continua olhando para a pessoa.
+O braço tem um eixo a mais do que precisaria. Com ele, dá para mudar o cotovelo de lugar
+enquanto o rosto continua olhando para a pessoa. Serve para escolher a melhor postura. Para
+desviar de uma mão, só isso não basta: o rosto também precisa sair do lugar.
+
+## Gestos antes de palavras
+
+Olhar, concordar, negar, ficar curioso, pensar, dormir e acordar. Cada gesto junta corpo, olhos
+e luz, e precisa ser entendido sem legenda.
+
+## Placas próprias
+
+A eletrônica vai para placas desenhadas para ele, pretas, com os mesmos símbolos das tampas.
+Menos fio solto e menos chance de curto. Mesmo escondida, a parte de dentro também é o Qinti.
 
 ![Os 7 eixos do Qinti](../imagens/eixos-pt.jpg)
 

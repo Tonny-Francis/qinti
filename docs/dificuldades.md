@@ -45,7 +45,30 @@ recusar alguns movimentos.
 ## Guardar uma ponta e pegar de volta
 
 Parecia simples. No primeiro desenho, a ponta guardada ficava apoiada no próprio encaixe, e o
-braço não conseguiria pegá-la. O suporte vai ser redesenhado.
+braço não conseguiria pegá-la. Havia um segundo problema: o encaixe segurava com mais força do
+que o braço consegue puxar.
+
+No desenho novo, um suporte aberto segura a ponta pelo pescoço, e a própria descida destrava o
+encaixe. Na simulação, ele guarda uma ponta e pega a outra sem bater. Falta provar com peças de
+verdade, que nunca encaixam tão certo quanto no computador.
+
+![Troca do abajur pela garra](../imagens/troca-de-ponta.jpg)
+
+## Desviar é mais difícil do que parece
+
+A primeira ideia era tirar só o cotovelo do caminho e deixar o rosto parado. Com uma mão de
+tamanho real, isso quase nunca deu tempo. Quando o rosto também sai do lugar, ele escapa em
+cerca de metade das vezes que a mão vem devagar, e quase nunca quando ela vem rápido.
+
+O teste também mostrou que ele enxerga mal o que vem da frente, justo onde a pessoa senta. A
+posição dos sensores está sendo revista.
+
+![A mão se aproxima e o Qinti sai do caminho](../imagens/desvio-da-mao.jpg)
+
+## Fios demais
+
+Quando o esquema elétrico ficou completo, apareceu uma lista longa de peças pequenas. Soltas
+dentro do corpo, virariam bagunça e risco de curto. Por isso ele vai ganhar placas próprias.
 
 ## Conversar sem se ouvir
 

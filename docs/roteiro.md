@@ -7,8 +7,8 @@ Cada etapa termina com uma pergunta respondida por teste. Sem resposta, nada é 
 | # | Etapa | Situação |
 |---|---|---|
 | 1 | Desenho no computador | quase pronto |
-| 2 | Simulação | principais riscos simulados; falta o desvio de pessoas |
-| 3 | Eletrônica | em desenho |
+| 2 | Simulação | principais riscos simulados; falta o desvio com ele em movimento |
+| 3 | Eletrônica | esquema pronto no papel; placas próprias por desenhar |
 | 4 | Sensores e desvio | em desenho |
 | 5 | Telas, luz e som | telas e luz definidas; som em aberto |
 | 6 | Controle dos movimentos | regras testadas em simulação |

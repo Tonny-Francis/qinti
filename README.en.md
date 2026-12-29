@@ -29,8 +29,10 @@ body of its own: it listens, answers and moves.
 
 - **Clean body.** Motors and screws are hidden; only the cables show, at the joints.
 - **No drilling.** The base clamps to the desk.
-- **A face that stays still while it dodges.** One extra axis lets the elbow move out of the
-  way with the screen in place. Today this works in simulation only.
+- **Dodges your hand.** When someone reaches in slowly, it tries to move out of the way and comes
+  back afterwards. Today this works in simulation only, and not in every case.
+- **Swaps its own tip.** It parks the lamp on a stand and picks up the gripper, unaided. Also in
+  simulation only.
 - **Low budget.** Common motors and 3D-printed parts instead of ready-made actuators.
 
 ![Qinti's 7 axes](imagens/eixos-en.jpg)

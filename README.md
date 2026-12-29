@@ -29,8 +29,10 @@ corpo próprio: escuta, responde e se mexe.
 
 - **Corpo liso.** Motores e parafusos ficam escondidos; só os cabos aparecem, nas juntas.
 - **Sem furar a mesa.** A base prende com um grampo.
-- **Rosto que não se mexe quando ele desvia.** Um eixo a mais deixa o cotovelo sair do
-  caminho com a tela parada. Hoje isso funciona só em simulação.
+- **Desvia da mão.** Se alguém se aproxima devagar, ele tenta sair do caminho e depois volta.
+  Hoje isso funciona só em simulação, e não em todos os casos.
+- **Troca a própria ponta.** Guarda o abajur num suporte e pega a garra, sem ajuda. Também só
+  em simulação.
 - **Baixo orçamento.** Motores comuns e peças impressas em 3D no lugar de atuadores prontos.
 
 ![Os 7 eixos do Qinti](imagens/eixos-pt.jpg)

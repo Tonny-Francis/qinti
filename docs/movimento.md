@@ -7,8 +7,15 @@
 ## Um eixo a mais
 
 Para pôr a tela em qualquer posição e ângulo bastam 6 eixos. O Qinti tem 7. Com o que sobra,
-quase sempre dá para mudar o cotovelo de lugar **sem mexer a tela**. É assim que ele
-pretende desviar de uma mão e continuar olhando para a pessoa.
+quase sempre dá para mudar o cotovelo de lugar **sem mexer a tela**.
+
+## Desviar de uma mão
+
+Mexer só o cotovelo não basta para desviar. O programa procura uma pose fora do caminho da mão,
+confere se dá tempo de chegar lá e só então sai. Depois que a mão vai embora, ele volta. Se não
+dá tempo, fica parado.
+
+![A mão se aproxima e o Qinti sai do caminho](../imagens/desvio-da-mao.jpg)
 
 ## Ensaio antes de sair
 
