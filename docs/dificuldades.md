@@ -68,7 +68,8 @@ posição dos sensores está sendo revista.
 ## Fios demais
 
 Quando o esquema elétrico ficou completo, apareceu uma lista longa de peças pequenas. Soltas
-dentro do corpo, virariam bagunça e risco de curto. Por isso ele vai ganhar placas próprias.
+dentro do corpo, virariam bagunça e risco de curto. Por isso ele ganhou placas próprias, já
+desenhadas para montar em casa, só com ferro de solda. Nenhuma foi fabricada ainda.
 
 ## Conversar sem se ouvir
 

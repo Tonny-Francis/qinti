@@ -27,6 +27,8 @@ O braço tem um eixo a mais do que precisaria. Com ele, dá para mudar o cotovel
 enquanto o rosto continua olhando para a pessoa. Serve para escolher a melhor postura. Para
 desviar de uma mão, só isso não basta: o rosto também precisa sair do lugar.
 
+![Os 7 eixos do Qinti](../imagens/eixos-pt.jpg)
+
 ## Gestos antes de palavras
 
 Olhar, concordar, negar, ficar curioso, pensar, dormir e acordar. Cada gesto junta corpo, olhos
@@ -34,10 +36,8 @@ e luz, e precisa ser entendido sem legenda.
 
 ## Placas próprias
 
-A eletrônica vai para placas desenhadas para ele, pretas, com os mesmos símbolos das tampas.
-Menos fio solto e menos chance de curto. Mesmo escondida, a parte de dentro também é o Qinti.
-
-![Os 7 eixos do Qinti](../imagens/eixos-pt.jpg)
+A eletrônica vai para placas desenhadas para ele, com um colibri gravado. Menos fio solto e
+menos chance de curto. Mesmo escondida, a parte de dentro também é o Qinti.
 
 ## A conversa pede, o braço decide
 
