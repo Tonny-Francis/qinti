@@ -70,10 +70,16 @@ Cusco on the elbow and sunrise over the Andes on the wrist.
 
 ![Reliefs on the shoulder, elbow and wrist](imagens/relevos.jpg)
 
+Inside, each part of the body has its own [board](docs/placas.md), engraved with the same
+hummingbird. None has been made yet.
+
+![Boards for the base, joints, wrist and tips](imagens/placas-en.jpg)
+
 ## Read more
 
 The detailed documents are in Portuguese: [ideas](docs/ideias.md),
 [difficulties](docs/dificuldades.md), [motion](docs/movimento.md),
+[boards](docs/placas.md),
 [safety](docs/seguranca.md) and [roadmap](docs/roteiro.md).
 
 ## What is not here

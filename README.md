@@ -70,6 +70,10 @@ de Cusco no cotovelo e o amanhecer nos Andes no punho.
 
 ![Relevos do ombro, do cotovelo e do punho](imagens/relevos.jpg)
 
+Por dentro, cada parte do corpo tem a sua [placa](docs/placas.md), com o mesmo colibri gravado.
+
+![Placas da base, das juntas, do punho e das pontas](imagens/placas.jpg)
+
 ## Leia mais
 
 | Documento | Conteúdo |
@@ -77,6 +81,7 @@ de Cusco no cotovelo e o amanhecer nos Andes no punho.
 | [Ideias](docs/ideias.md) | O que guia o desenho, e por quê |
 | [Dificuldades](docs/dificuldades.md) | Os problemas encontrados e como estão sendo tratados |
 | [Movimento](docs/movimento.md) | Desvio, ensaio e posições a evitar |
+| [Placas](docs/placas.md) | A eletrônica de cada parte do corpo |
 | [Segurança](docs/seguranca.md) | Queda de energia, contato e riscos em aberto |
 | [Roteiro](docs/roteiro.md) | Etapas do projeto e situação de cada uma |
 

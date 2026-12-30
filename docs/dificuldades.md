@@ -69,7 +69,7 @@ posição dos sensores está sendo revista.
 
 Quando o esquema elétrico ficou completo, apareceu uma lista longa de peças pequenas. Soltas
 dentro do corpo, virariam bagunça e risco de curto. Por isso ele ganhou placas próprias, já
-desenhadas para montar em casa, só com ferro de solda. Nenhuma foi fabricada ainda.
+desenhadas para montar em casa, só com ferro de solda. Nenhuma foi fabricada ainda. [Veja como são](placas.md).
 
 ## Conversar sem se ouvir
 

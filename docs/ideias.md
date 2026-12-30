@@ -38,6 +38,7 @@ e luz, e precisa ser entendido sem legenda.
 
 A eletrônica vai para placas desenhadas para ele, com um colibri gravado. Menos fio solto e
 menos chance de curto. Mesmo escondida, a parte de dentro também é o Qinti.
+[Veja as placas](placas.md).
 
 ## A conversa pede, o braço decide
 
